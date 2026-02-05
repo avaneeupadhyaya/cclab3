@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spam Detection ML App</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        input {
+            padding: 6px;
+        }
+
+        button {
+            padding: 6px 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Center Heading with SRN -->
+    <h1>PES2UG23CS108</h1>
+
+    <h2>Spam Detection using ML (Dockerized)</h2>
+
+    <form method="POST">
+        <input type="text" name="message" placeholder="Enter message" size="45" required>
+        <br><br>
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if result %}
+        <h3>Prediction: {{ result }}</h3>
+    {% endif %}
+
+</body>
+</html>
